@@ -1,2 +1,0 @@
-La realización de nuestro proyecto consiste en realizar una web muy parecida a Instagram en la que los usuarios puedan subir fotos que van a durar 24 horas
-permitiendo interactuar con otros usuarios y formar una red local que permita tener a todos los usuarios conectados y conocerse mejor.
