@@ -11,3 +11,8 @@ Las fotos que suban los usuarios a la web solo durarán 24 horas y podrán inter
 1. Fomentar la comunicación y las relaciones sociales de los estudiantes
 2. Desarrollar los conocimientos de programación y diseño durante el proyecto
 3. Gestionar el proyecto con diferentes tareas repartidas entre los integrantes para intentar cumplir un objetivo temporal y de calidad marcado internamente
+## **Estado del proyecto**
+El proyecto ya está en marcha y todos los miembros ya están trabajando en sus respectivas tareas. A medida que vayan surgiendo problemas intentaremos
+ir subsanándolos para cumplir con el tiempo de realización y con todas las funciones que queremos implementar
+
+Para poder ver el **readme** del proyecto pulse [aquí](https://github.com/sag1011/GESPRO_Teoria_2022/blob/main/README.md)
