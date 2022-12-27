@@ -34,7 +34,7 @@ El usuario podra mandar un mensaje con texto y emoticonos a cualquier seguidor q
 ### Chat de Ayuda: 
 Esta tarea permitira que el usuario pueda contactar a la atencion de cliente a traves de un chat con un bot programado para ayudar con 
 las ayudas mas comunes y en el caso de que no le pueda ayudar, le guiara al usuario al resto de metodos de ayuda.
-###Correo de ayuda: 
+### Correo de ayuda: 
 Esta tarea le llevara al usuario al correo preferible de el mismo con la direccion de correo de ayuda de Ubugram en la que le 
 intentaremos contestar lo antes posible.
 ### Telefono de Ayuda: 
