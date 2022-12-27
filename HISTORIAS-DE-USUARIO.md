@@ -3,6 +3,7 @@ En esta parte de la Wiki se verán reflejadas las historias de usuario que se ha
 ## CREACION DE USUARIOS
 ### Crear Usuario: 
 Esta funcion es para crear la cuenta del usuario y poder empezar a utilizar la aplicacion.
+
 Sus condiciones son:
     - El usuario tendrá que verificar su correo electrónico
     - La contraseña tiene que ser de por lo menos 10 caracteres de los cuales 4 tienen que ser numeros o simbolos.
