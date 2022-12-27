@@ -12,6 +12,7 @@ Simplemente no ha ido como estaba planificado.
 ### 2º SPRINT:
 En este caso el SPRINT tiene menos duración pero el trabajo de los asignados con cada tarea es mayor y conseguimos terminar a tiempo y
 según lo previsto el SPRINT completo incluidas las tareas no completadas en el anterior.
+INCIDENCIA: Tuvimos un error y se solaparon los dos SPRINT y por eso en la hoja de ruta aparece una incidencia en amarillo.
 ### 3º SPRINT:
 Este SPRINT se completa con un trabajo exhaustivo el último día antes de la entrega del proyecto y conseguimos completarlo según lo previsto también.
 ## HISTORIAL
