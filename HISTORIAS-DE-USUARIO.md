@@ -10,12 +10,16 @@ Sus condiciones son:
 
     - La contraseña tiene que ser de por lo menos 10 caracteres de los cuales 4 tienen que ser numeros o simbolos.
 
+Estimacion: 4
+
 ### Log In: 
 Esta funcion es para poder iniciar sesion en la aplicacion desde un dispositivo.
 
 Sus condiciones son:
 
     - El usuario y la contraseña tienen que estar correctos.
+Estimacion: 3
+
 
 ### Log Out: 
 Esta funcion es para poder cerrar la sesion de un dispositivo.
